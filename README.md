@@ -67,7 +67,7 @@ technique, implementation, or common mistake.
 ## Planned Topics
 
 ### 1. Arrays
-- [ ] Array Traversal and Basic Operations
+- ✅ [01. Array Traversal and Basic Operations](./01-array-traversal-and-basic-operations/)
 - [ ] Maximum and Minimum Elements
 - [ ] Reversal and Rotation
 - [ ] Prefix Sums
