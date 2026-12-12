@@ -68,7 +68,7 @@ technique, implementation, or common mistake.
 
 ### 1. Arrays
 - ✅ [Array Traversal and Basic Operations](./1.Arrays/01-array-traversal-and-basic-operations/)
-- [ ] Maximum and Minimum Elements
+- ✅ [Maximum and Minimum Elements](./1.Arrays/02-maximum-and-minimum-elements/)
 - [ ] Reversal and Rotation
 - [ ] Prefix Sums
 - [ ] Array-Based Problem-Solving Patterns
